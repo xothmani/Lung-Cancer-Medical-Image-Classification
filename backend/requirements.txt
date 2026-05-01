@@ -1,0 +1,6 @@
+flask==2.3.3
+flask-cors==4.0.0
+tensorflow==2.16.1  # or 2.17.1, 2.18.1, etc.
+pillow==10.3.0
+numpy==1.26.4
+gunicorn==21.2.0

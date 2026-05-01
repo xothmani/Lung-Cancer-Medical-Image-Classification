@@ -1,0 +1,39 @@
+# Virtual environments
+tf-env/
+venv/
+backend/venv/
+env/
+.env
+
+# Dataset (too large for GitHub — 1.8 GB)
+backend/data/
+
+# Node modules
+frontend/node_modules/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Build output
+frontend/build/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Office temp files
+~$*
+*.tmp
+
+# Report and presentation (local only)
+Rapport et présentation/
